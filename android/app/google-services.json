@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306947247209",
+    "project_id": "urbangreenspace-e9aec",
+    "storage_bucket": "urbangreenspace-e9aec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306947247209:android:d07a29623dcb6e3e38e6f8",
+        "android_client_info": {
+          "package_name": "com.mab.urbangreenspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBDXx3GY4nfB5I1S_o2eUYMUH85oR9fXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
